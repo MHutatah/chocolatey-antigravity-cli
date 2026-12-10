@@ -9,14 +9,14 @@ install time directly from Google's official public storage bucket
 (storage.googleapis.com/antigravity-public), using URLs published by Google's
 official CLI auto-updater manifests:
 
-  x64:   https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.27-6126849739325440/windows-x64/cli_windows_x64.exe
-  arm64: https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.27-6126849739325440/windows-arm/cli_windows_arm64.exe
+  x64:   https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.28-5974023193100288/windows-x64/cli_windows_x64.exe
+  arm64: https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.28-5974023193100288/windows-arm/cli_windows_arm64.exe
 
 SHA512 checksums (also embedded in tools\chocolateyinstall.ps1), read from
 Google's official CLI auto-updater manifests:
 
-  x64:   DE9B1EB9E7D32996152A3432AD3A6EADCE4CA29EE60356E002A6D16849FFC15976BC8B3455D2289B2B661EC31C35E7AD7EFB8CD58ECD495DF73499493CDD0B39
-  arm64: E0B2AB6F9DFAF4FBDF114D0A8EEC1EC22789D9F7F275B752DA92864B14D450987E6B7F5267474B8548E8E89F6DCD415412665FF96F396E78C79AB4E8FC70EE79
+  x64:   EE581D1175B4555AA23B43BCA2C34CF32F62762DD22579692D6447724FF8880E90A3EFB10B16AEC30E55DB0D01B43401518FCAA3B464DEA2AF54D0DAF799B4A1
+  arm64: 184B61445E9F1F5E6FA61B57B2608D55F5F95AAA620D35BDDDD9923FEF85E4BF975F480C53F100A1112B854B3FD8736C50AEE1AF5CF220C31E8112DC19DA3B5E
 
 To verify, download a file above and compare its hash:
 

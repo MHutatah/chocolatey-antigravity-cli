@@ -14,12 +14,12 @@ $packageArgs = @{
 
 switch ($env:PROCESSOR_ARCHITECTURE) {
     'ARM64' {
-        $packageArgs.url      = 'https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.32-6473668667244544/windows-arm/cli_windows_arm64.exe'
-        $packageArgs.checksum = '0D7E18C84E965B38E6644856B315245D50F6F98C713CE5B951BFC21A4EA7A13580658351598DA1B205D2C4B61DEB1A4381C3970E73DCAADEACF2993C5714C93F'
+        $packageArgs.url      = 'https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.0-6289397793030144/windows-arm/cli_windows_arm64.exe'
+        $packageArgs.checksum = '134D9EDF4015079A233DD36B50B676B82A331D3ABD8D97B7AFDB98B830B9F85541AE1FD026D55D442E48872F122A3AED4CA6A831FEBAB636AE8A95CA3E721A22'
     }
     default {
-        $packageArgs.url      = 'https://storage.googleapis.com/antigravity-public/antigravity-cli/1.5.32-6473668667244544/windows-x64/cli_windows_x64.exe'
-        $packageArgs.checksum = '4A5492FED2CF8EE1B1FD3918C8EA321652847832EACBE7140AE5A66F168303E5B9ED3DA0383789E705B58C0048DD1F164839E26219A08E61E0C6670D16E3A3E9'
+        $packageArgs.url      = 'https://storage.googleapis.com/antigravity-public/antigravity-cli/1.6.0-6289397793030144/windows-x64/cli_windows_x64.exe'
+        $packageArgs.checksum = '46EE993D922181586014B1A216A3463FD7FAB42E6D13403BD3A6211472284BA4ECF61BB6C7D26AA3FA1C5F885A2FCFB1E5C27E6886800A86A5CA782D3881D130'
     }
 }
 
